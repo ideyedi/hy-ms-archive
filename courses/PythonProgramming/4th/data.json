@@ -1,0 +1,12 @@
+[
+    {
+        "name":"eyedi",
+        "lab": "MLlab",
+        "grade": "A"
+    },
+    {
+        "name":"student_a",
+        "lab": "Networklab",
+        "grade": "B"
+    }       
+]
